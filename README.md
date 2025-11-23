@@ -1,4 +1,4 @@
-Projek mandiri sebelum Tugas Besar, repository ini dibuat untuk dokumentasi pribadi sekaligus sharing untuk rekan-rekan.
+Proyek mandiri sebelum Tugas Besar, repository ini dibuat untuk dokumentasi pribadi sekaligus sharing untuk rekan-rekan.
 
 Dashboard IoT ringan berbasis HTML + JavaScript yang menampilkan data sensor secara realtime melalui MQTT WebSocket, seklaigus mendukung pembacaan data historis dari file CSV per hari.
 
