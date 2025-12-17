@@ -1,0 +1,5 @@
+pyserial        # komunikasi ESP32 <-> Python (COM port, readline)
+customkinter    # GUI utama
+matplotlib      # realtime plot & history plot
+numpy           # magnitude, FFT, filtering
+pandas          # load CSV history
